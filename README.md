@@ -105,15 +105,15 @@ flowchart TD
 
 ## Technology Stack
 
-| Layer                  | Technology                                                                         | Purpose                                                   |
-| :--------------------- | :--------------------------------------------------------------------------------- | :-------------------------------------------------------- |
-| **Frontend Framework** | [React 19](https://react.dev/) + [Vite 8](https://vite.dev/)                       | High-performance reactive user interface                  |
-| **Styling & Assets**   | [Tailwind CSS 3.4](https://tailwindcss.com/) + [Lucide Icons](https://lucide.dev/) | Clean, modern neo-morphic dashboard aesthetic             |
-| **Mobile Runtime**     | [Capacitor 6](https://capacitorjs.com/)                                            | Hybrid web-to-native Android runtime bridge               |
-| **Native Android**     | Java, Android SDK 34                                                               | `BroadcastReceiver`, `NotificationListenerService`        |
-| **Backend API**        | [Node.js](https://nodejs.org/) + [Express 5](https://expressjs.com/)               | RESTful services, deduplication, and analytics            |
-| **Database**           | [MongoDB Atlas](https://www.mongodb.com/atlas) + Mongoose                          | Cloud document database with indexed transaction models   |
-| **Cloud Hosting**      | [Render](https://render.com/)                                                      | Live API deployment (`https://spendly-kokn.onrender.com`) |
+| Layer                  | Technology                                                                         | Purpose                                                 |
+| :--------------------- | :--------------------------------------------------------------------------------- | :------------------------------------------------------ |
+| **Frontend Framework** | [React 19](https://react.dev/) + [Vite 8](https://vite.dev/)                       | High-performance reactive user interface                |
+| **Styling & Assets**   | [Tailwind CSS 3.4](https://tailwindcss.com/) + [Lucide Icons](https://lucide.dev/) | Clean, modern neo-morphic dashboard aesthetic           |
+| **Mobile Runtime**     | [Capacitor 6](https://capacitorjs.com/)                                            | Hybrid web-to-native Android runtime bridge             |
+| **Native Android**     | Java, Android SDK 34                                                               | `BroadcastReceiver`, `NotificationListenerService`      |
+| **Backend API**        | [Node.js](https://nodejs.org/) + [Express 5](https://expressjs.com/)               | RESTful services, deduplication, and analytics          |
+| **Database**           | [MongoDB Atlas](https://www.mongodb.com/atlas) + Mongoose                          | Cloud document database with indexed transaction models |
+| **Cloud Hosting**      | [Render](https://render.com/)                                                      | Live API deployment                                     |
 
 ---
 
@@ -323,7 +323,7 @@ Transactions are managed through Mongoose (`backend/models/Transaction.js`):
 
 ---
 
-## 🌐 API Reference
+## API Reference
 
 | Method   | Endpoint                    | Description                                                 | Sample Payload / Params                                                          |
 | :------- | :-------------------------- | :---------------------------------------------------------- | :------------------------------------------------------------------------------- |

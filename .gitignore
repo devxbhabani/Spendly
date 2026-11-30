@@ -28,3 +28,4 @@ dist-ssr
 .env.*
 *.env
 !.env.example
+app-ui-example.jpeg Personal_Expenses_Tracker_Guide.docx
